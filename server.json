@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.maaakso/contexter",
   "title": "Contexter",
-  "description": "One shared project context across ChatGPT, Claude, Telegram and any MCP client. Save results and notes explicitly, continue them in another assistant, and share the context with people who use their own AI.",
+  "description": "Share one project context across ChatGPT, Claude, Telegram and any MCP client.",
   "version": "1.0.0",
   "websiteUrl": "https://contexterai.com",
   "repository": {
