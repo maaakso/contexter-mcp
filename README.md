@@ -1,4 +1,6 @@
 # Contexter
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-maaakso-contexter-mcp-c505c0b0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-maaakso-contexter-mcp-c505c0b0)
+
 
 **Share one AI context across ChatGPT, Claude and Telegram.**
 
